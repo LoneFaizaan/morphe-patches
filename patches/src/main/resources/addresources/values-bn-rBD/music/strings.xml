@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">লাইব্রেরি ট্যাবে \'পছন্দের মিউজিক\' লুকিয়ে রাখে</string>
   <string name="morphe_music_hide_library_artists_title">আর্টিস্টদের লুকান</string>
   <string name="morphe_music_hide_library_artists_summary">লাইব্রেরি ট্যাবে আর্টিস্টদের লুকায়</string>
+  <string name="morphe_music_hide_no_connection_bar_title">\'কোন সংযোগ নেই\' বারটি হাইড করুন</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">স্ক্রিনের নিচের দিকে সংযোগের অবস্থার বার এবং অফলাইন প্রম্পটটি হাইড করে</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">নিচের বারটি সরিয়ে ফেলে যা কোনো সংযোগ নেই, খারাপ সংযোগ বা পুনরায় অনলাইনে এসেছে তা দেখায়, এবং অফলাইন প্রম্পটটি সরিয়ে ফেলে যা ডাউনলোডের সাথে লিঙ্ক করা থাকে</string>
   <string name="morphe_music_hide_list_shelves_title">তালিকা শেল্ফগুলো লুকান</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">হোম এবং ব্রাউজ ফিড থেকে গানের এবং প্লেলিস্টের উল্লম্ব সারিগুলো সরিয়ে ফেলে</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">লিরিক্স প্যানেল</string>

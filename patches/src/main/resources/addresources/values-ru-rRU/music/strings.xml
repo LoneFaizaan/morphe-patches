@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Скрывает раздел \"Понравившаяся музыка\" на вкладке \"Библиотека\"</string>
   <string name="morphe_music_hide_library_artists_title">Скрыть исполнителей</string>
   <string name="morphe_music_hide_library_artists_summary">Скрывает исполнителей на вкладке \"Библиотека\"</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Скрыть панель «Нет подключения»</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Скрывает панель статуса подключения и уведомление об автономном режиме в нижней части экрана</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Удаляет нижнюю панель, отображающую сообщения «Нет подключения», «Плохое соединение» или «Снова в сети», а также уведомление об автономном режиме со ссылкой на загрузки</string>
   <string name="morphe_music_hide_list_shelves_title">Скрыть разделы-списки</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Удаляет вертикальные строки песен и плейлистов из лент главного экрана и раздела «Обзор»</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Панель с текстом песни</string>

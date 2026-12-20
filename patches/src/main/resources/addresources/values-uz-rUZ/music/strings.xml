@@ -201,6 +201,9 @@ Eksport papkasi: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Kutubxona yorlig‘ida \"Yoqtirilgan musiqa\"ni yashiradi</string>
   <string name="morphe_music_hide_library_artists_title">Ijrochilarni yashirish</string>
   <string name="morphe_music_hide_library_artists_summary">Kutubxona sahifasidagi ijrochilarni yashiradi</string>
+  <string name="morphe_music_hide_no_connection_bar_title">\"Aloqa yo\"q\" satrini yashirish</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Ekran pastidagi aloqa holati satrini va oflayn bildirishnomani yashiradi</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Aloqa yo\"q, Aloqa yomon yoki Yana onlayn holatini ko\'rsatuvchi pastki satrni va yuklab olishlarga havola beruvchi oflayn bildirishnomani olib tashlaydi</string>
   <string name="morphe_music_hide_list_shelves_title">Ro‘yxat javonlarini yashirish</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Bosh sahifa va ko\'rish lentalaridan vertikal qo\'shiq va pleylist qatorlarini olib tashlaydi</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Qo‘shiq matni paneli</string>

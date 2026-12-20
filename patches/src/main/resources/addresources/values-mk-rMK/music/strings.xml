@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Ги крие „Омилена музика“ во табот Библиотека</string>
   <string name="morphe_music_hide_library_artists_title">Скриј ги изведувачите</string>
   <string name="morphe_music_hide_library_artists_summary">Ги крие изведувачите во табот Библиотека</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Скриј ја лентата \"Нема врска\"</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Ја крие лентата за статус на врската и пораката за офлајн режим на дното на екранот</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Ја отстранува долната лента што прикажува Нема врска, Лоша врска или Повторно онлајн, како и пораката за офлајн режим која води до преземањата</string>
   <string name="morphe_music_hide_list_shelves_title">Скриј листа-полици</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Ги отстранува вертикалните редови со песни и листи за репродукција од почетниот фид и фидот за пребарување</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Панел за текстови</string>

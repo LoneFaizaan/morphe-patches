@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">ซ่อน \'เพลงที่ชอบ\' ในแท็บคลัง</string>
   <string name="morphe_music_hide_library_artists_title">ซ่อนศิลปิน</string>
   <string name="morphe_music_hide_library_artists_summary">ซ่อนศิลปินในแท็บคลังเพลง</string>
+  <string name="morphe_music_hide_no_connection_bar_title">ซ่อนแถบ \'ไม่มีการเชื่อมต่อ\'</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">ซ่อนแถบสถานะการเชื่อมต่อและคำแนะนำการใช้งานแบบออฟไลน์ที่ด้านล่างของหน้าจอ</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">นำแถบด้านล่างที่แสดงว่า ไม่มีการเชื่อมต่อ, การเชื่อมต่อไม่เสถียร หรือ กลับมาออนไลน์แล้ว ออก รวมถึงคำแนะนำการใช้งานแบบออฟไลน์ที่ลิงก์ไปยังรายการดาวน์โหลด</string>
   <string name="morphe_music_hide_list_shelves_title">ซ่อนชั้นวางรายการ</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">นำแถวเพลงและเพลย์ลิสต์แนวตั้งออกจากฟีดหน้าแรกและฟีดเรียกดู</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">แผงเนื้อเพลง</string>

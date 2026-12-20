@@ -201,6 +201,9 @@ Exportmap: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Verbergt \'Gelikte muziek\' in het tabblad Bibliotheek</string>
   <string name="morphe_music_hide_library_artists_title">Artiesten verbergen</string>
   <string name="morphe_music_hide_library_artists_summary">Verbergt artiesten in het tabblad Bibliotheek</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Verberg balk \'Geen verbinding\'</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Verbergt de statusbalk voor de verbinding en de offline-prompt onderaan het scherm</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Verwijdert de onderste balk die Geen verbinding, Slechte verbinding of Weer online weergeeft, en de offline-prompt die naar downloads linkt</string>
   <string name="morphe_music_hide_list_shelves_title">Lijstplanken verbergen</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Verwijder verticale rijen met nummers en afspeellijsten uit de home- en exploreer-feeds</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Songtekst paneel</string>

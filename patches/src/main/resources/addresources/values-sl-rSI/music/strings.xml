@@ -201,6 +201,9 @@ Izvozna mapa: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Skrije \"Všečkano glasbo\" na zavihku Knjiznica</string>
   <string name="morphe_music_hide_library_artists_title">Skrij umetnike</string>
   <string name="morphe_music_hide_library_artists_summary">Skrije umetnike v zavihku Knjiznica</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Skrij vrstico \"Ni povezave\"</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Skrije vrstico s statusom povezave in pozivnik za brezpodno stanje na dnu zaslona</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Odstrani spodnjo vrstico, ki prikazuje Ni povezave, Slaba povezava ali Ponovno na spletu, ter pozivnik za brezpodno stanje, ki vodi do datotek za prenos</string>
   <string name="morphe_music_hide_list_shelves_title">Skrij police s seznami</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Odstrani navpične vrstice pesmi in seznamov predvajanja iz početnega podajanja in podajanja za brskanje</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Plošča z besedili</string>

@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">مخفی کردن \"موسیقی پسندیده\" در برگه کتابخانه</string>
   <string name="morphe_music_hide_library_artists_title">پنهان‌کردن هنرمندان</string>
   <string name="morphe_music_hide_library_artists_summary">هنرمندان را در زبانه کتابخانه پنهان می‌کند</string>
+  <string name="morphe_music_hide_no_connection_bar_title">مخفی کردن نوار \"عدم اتصال\"</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">نوار وضعیت اتصال و اعلان آفلاین در پایین صفحه را مخفی می‌کند</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">نوار پایینی که وضعیت‌های \"عدم اتصال\"، \"اتصال ضعیف\" یا \"بازگشت به حالت آنلاین\" را نمایش می‌دهد و همچنین اعلان آفلاین که به بخش دانلودها لینک شده است را حذف می‌کند</string>
   <string name="morphe_music_hide_list_shelves_title">پنهان‌کردن قفسه‌های فهرستی</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">ردیف‌های عمودی آهنگ‌ها و لیست‌های پخش را از فیدهای خانه و مرور حذف می‌کند</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">پنل متن آهنگ</string>

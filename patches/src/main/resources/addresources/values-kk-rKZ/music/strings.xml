@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Кітапхана қойындысында \"Ұнаған музыканы\" жасырады</string>
   <string name="morphe_music_hide_library_artists_title">Әртістерді жасыру</string>
   <string name="morphe_music_hide_library_artists_summary">Кітапхана қойындысындағы әртістерді жасырады</string>
+  <string name="morphe_music_hide_no_connection_bar_title">\"Байланыс жоқ\" жолағын жасыру</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Экранның төменгі жағындағы байланыс күйінің жолағын және офлайн хабарламасын жасырады</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Байланыс жоқ, Байланыс нашар немесе Қайта қосылды деп көрсететін төменгі жолақты және жүктеулерге сілтеме жасайтын офлайн хабарламасын алып тастайды</string>
   <string name="morphe_music_hide_list_shelves_title">Тізім сөрелерін жасыру</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Басты және шолу ленталарынан тік ән және ойнату тізімі жолдарын алып тастайды</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Мәтіндер панелі</string>

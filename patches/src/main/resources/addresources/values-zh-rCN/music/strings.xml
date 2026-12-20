@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">在“音乐库”标签页中隐藏“喜欢的音乐”</string>
   <string name="morphe_music_hide_library_artists_title">隐藏艺术家</string>
   <string name="morphe_music_hide_library_artists_summary">在“音乐库”标签页中隐藏艺术家</string>
+  <string name="morphe_music_hide_no_connection_bar_title">隐藏“无网络连接”栏</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">隐藏屏幕底部的连接状态栏和离线提示</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">移除显示“无网络连接”、“连接质量差”或“已恢复在线”的底部栏，以及链接至下载内容的离线提示</string>
   <string name="morphe_music_hide_list_shelves_title">隐藏列表展示区域</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">从首页和浏览 Feed 中移除垂直的歌曲和播放列表行</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">歌词面板</string>

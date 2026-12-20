@@ -201,6 +201,9 @@ Folder za izvoz: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Sakriva \"Omiljenu muziku\" u kartici Biblioteka</string>
   <string name="morphe_music_hide_library_artists_title">Sakrij izvođače</string>
   <string name="morphe_music_hide_library_artists_summary">Sakriva izvođače u kartici Biblioteka</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Sakrij traku \"Nema veze\"</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Sakriva traku statusa veze i obaveštenje o offline režimu na dnu ekrana</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Uklanja donju traku koja prikazuje Nema veze, Loša veza ili Ponovo na mreži, kao i obaveštenje o offline režimu koje vodi do preuzimanja</string>
   <string name="morphe_music_hide_list_shelves_title">Sakrij police sa listom</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Uklanja vertikalne redove pesama i plejlista sa početnog feed-a i feed-a za pretraživanje</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Panel tekstova</string>

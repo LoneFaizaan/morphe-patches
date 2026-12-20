@@ -201,6 +201,9 @@ Eksporta mapi: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Slēpj \"Patikusī mūzika\" bibliotēkas cilnē</string>
   <string name="morphe_music_hide_library_artists_title">Slēpt artistus</string>
   <string name="morphe_music_hide_library_artists_summary">Slēpj artistus bibliotēkas cilnē</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Slēpt joslu \"Nav savienojuma\"</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Slēpj savienojuma statusa joslu un paziņojumu par režīmu bezsaistē ekrāna apakšā</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Noņem apakšjoslu, kurā tiek rādīts \"Nav savienojuma\", \"Slikts savienojums\" vai \"Atkal tiešsaistē\", kā arī paziņojumu par režīmu bezsaistē ar saiti uz lejupielādēm</string>
   <string name="morphe_music_hide_list_shelves_title">Slēpt saraksta plauktus</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Noņem vertikālās dziesmu un atskaņošanas sarakstu rindas no sākuma un pārlūkošanas plūdēm</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Dziesmu tekstu panelis</string>

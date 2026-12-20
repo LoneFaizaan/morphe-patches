@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">लाइब्रेरी टैब में \'पसंद किया गया संगीत\' छिपाता है</string>
   <string name="morphe_music_hide_library_artists_title">कलाकारों को छिपाएँ</string>
   <string name="morphe_music_hide_library_artists_summary">लाइब्रेरी टैब में कलाकारों को छिपाता है</string>
+  <string name="morphe_music_hide_no_connection_bar_title">\'कोई कनेक्शन नहीं\' बार छिपाएं</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">स्क्रीन के नीचे कनेक्शन स्थिति बार और ऑफ़लाइन प्रॉम्प्ट को छिपाता है</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">वह बॉटम बार हटा देता है जो \'कोई कनेक्शन नहीं\', \'खराब कनेक्शन\' या \'वापस ऑनलाइन\' दिखाता है, और ऑफ़लाइन प्रॉम्प्ट हटा देता है जो डाउनलोड से लिंक करता है</string>
   <string name="morphe_music_hide_list_shelves_title">सूची शेल्फ छुपाएं</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">होम और ब्राउज़ फीड से वर्टिकल गाना और प्लेलिस्ट रो को हटाता है</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">गीत के बोल पैनल</string>

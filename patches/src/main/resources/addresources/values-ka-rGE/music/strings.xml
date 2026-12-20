@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">მალავს \"მოწონებული მუსიკა\"-ს ბიბლიოთეკის ჩანართში</string>
   <string name="morphe_music_hide_library_artists_title">მ শিল্পীების დამალვა</string>
   <string name="morphe_music_hide_library_artists_summary">მალავს შემსრულებლებს ბიბლიოთეკის ჩანართში</string>
+  <string name="morphe_music_hide_no_connection_bar_title">დამალეთ \"კავშირი არ არის\" პანელი</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">მალავს კავშირის სტატუსის პანელს და ოფლაინ შეტყობინებას ეკრანის ქვედა ნაწილში</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">აშორებს ქვედა პანელს, რომელიც აჩვენებს შეტყობინებებს: \"კავშირი არ არის\", \"სუსტი კავშირი\" ან \"კავშირი აღდგენილია\", ასევე ოფლაინ შეტყობინებას, რომელიც გადაკავშირებულია ჩამოტვირთვებთან</string>
   <string name="morphe_music_hide_list_shelves_title">სიების თვლების დამალვა</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">მთავარი გვერდისა და ძიების ფიდიდან აქრობს სიმღერებისა და პლეილისტების ვერტიკალურ სტრიქონებს</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">ტექსტების პანელი</string>

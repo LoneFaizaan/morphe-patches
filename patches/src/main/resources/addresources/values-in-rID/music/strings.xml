@@ -201,6 +201,9 @@ Folder ekspor: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Menyembunyikan \'Musik yang disukai\' di tab Koleksi</string>
   <string name="morphe_music_hide_library_artists_title">Sembunyikan artis</string>
   <string name="morphe_music_hide_library_artists_summary">Menyembunyikan artis di tab Koleksi</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Sembunyikan bil \'Tidak ada koneksi\'</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Menyembunyikan bil status koneksi dan perintah luring di bagian bawah layar</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Menghapus bil bawah yang menunjukkan Tidak ada koneksi, Koneksi buruk atau Kembali daring, serta perintah luring yang tertaut ke unduhan</string>
   <string name="morphe_music_hide_list_shelves_title">Sembunyikan rak daftar</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Menghapus baris lagu dan daftar putar vertikal dari feed beranda dan jelajahi</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Panel Lirik</string>

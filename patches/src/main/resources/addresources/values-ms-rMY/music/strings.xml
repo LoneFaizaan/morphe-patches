@@ -201,6 +201,9 @@ Folder eksport: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Menyembunyikan \'Muzik yang disukai\' dalam tab Perpustakaan</string>
   <string name="morphe_music_hide_library_artists_title">Sorokkan artis</string>
   <string name="morphe_music_hide_library_artists_summary">Menyembunyikan artis dalam tab Perpustakaan</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Sembunyikan bar \'Tiada sambungan\'</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Menyembunyikan bar status sambungan dan gesaan luar talian di bahagian bawah skrin</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Mengeluarkan bar bawah yang menunjukkan Tiada sambungan, Sambungan lemah atau Kembali dalam talian, dan gesaan luar talian yang menghubungkan ke muat turun</string>
   <string name="morphe_music_hide_list_shelves_title">Sorokkan laci senarai</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Mengeluarkan baris lagu dan senarai main menegak daripada feed utama dan semak</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Panel lirik</string>

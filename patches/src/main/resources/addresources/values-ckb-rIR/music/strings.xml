@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">\'مۆسیقای بەدڵبوو\' لە بەشی کتێبخانەدا دەشارێتەوە</string>
   <string name="morphe_music_hide_library_artists_title">شاردنەوەی هونەرمەندەکان</string>
   <string name="morphe_music_hide_library_artists_summary">شاردنەوەی هونەرمەندەکان لە بەشی کتێبخانە</string>
+  <string name="morphe_music_hide_no_connection_bar_title">شریتنی شریتی \'پەیوەندی نییە\'</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">شریتی بارودۆخی پەیوەندی و ئاگادارکەرەوەی ئۆفلاین لە خوارەوەی شاشەکە دەشریت</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">شریتی خوارەوە کە \'پەیوەندی نییە\'، \'پەیوەندی خراپە\' یان \'گەڕایەوە سەر ئۆنلاین\' پیشان دەدات و ئاگادارکەرەوەی ئۆفلاین کە بەستەرە بۆ داگرتنەکان لادەبات</string>
   <string name="morphe_music_hide_list_shelves_title">ڕەفەکانی لیستەکە بشارەوە</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">ڕیزە ستوونییەکانی گۆرانی و لیستەی لێدان لە فییدەکانی سەرەکی و گەڕان لادەبات</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">پانێڵی تێکستەکان</string>

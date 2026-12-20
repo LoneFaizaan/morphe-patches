@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">लायब्ररी टॅबमधील \'आवडलेले संगीत\' लपवते</string>
   <string name="morphe_music_hide_library_artists_title">कलाकार लपवा</string>
   <string name="morphe_music_hide_library_artists_summary">लायब्ररी टॅबमधील कलाकार लपवते</string>
+  <string name="morphe_music_hide_no_connection_bar_title">\'कनेक्शन नाही\' बार लपावा</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">स्क्रीनच्या तळाशी असलेला कनेक्शन स्थिती बार आणि ऑफलाइन प्रॉम्प्ट लपवते</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">कनेक्शन नाही, खराब कनेक्शन किंवा पुन्हा ऑनलाइन असल्याचे दर्शविणारा तळाचा बार आणि डाउनलोड्सशी लिंक असलेला ऑफलाइन प्रॉम्प्ट काढून टाकते</string>
   <string name="morphe_music_hide_list_shelves_title">यादी शेल्फ लपवा</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">होम आणि ब्राउझ फीडमधून उभे गाणे आणि प्लेलिस्ट रोज काढून टाकते</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">गीतांचे पॅनेल</string>

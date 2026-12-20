@@ -201,6 +201,9 @@ Foldera exportê: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">\'Muzîka dilizotî\' di tabê Pirtûkxaneyê de veşêre</string>
   <string name="morphe_music_hide_library_artists_title">Hunermend vî</string>
   <string name="morphe_music_hide_library_artists_summary">Hunermendên di tabê ya Pirtûkxaneyê de vedişêre</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Şirita \'Têkiliyê tune ye\' veşêre</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Şirita rewşa têkiliyê û agahdariya offline li binê ekranê veşêre</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Şirita binê ku \'Têkiliyê tune ye\', \'Têkiliya xerab e\' an \' tênê vegere\' nîşan dide û agahdariya offline ya ku bi daxezan ve girêdayî ye dijite</string>
   <string name="morphe_music_hide_list_shelves_title">Veşartina Refên Lîsteyê</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Rêzên stûnî yên stran û lêgeran ji feedên malê û lêgeran radike</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Panela lîrîkê</string>

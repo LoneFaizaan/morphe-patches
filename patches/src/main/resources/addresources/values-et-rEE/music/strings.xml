@@ -201,6 +201,9 @@ Ekspordikaust: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Peidab teegivahekaardil jaotuse \"Lemmikmuusika\"</string>
   <string name="morphe_music_hide_library_artists_title">Peida artistid</string>
   <string name="morphe_music_hide_library_artists_summary">Peidab teegivahekaardil artistid</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Peida \"Puudub ühendus\" riba</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Peidab ühenduse oleku riba ja ekraani allosaas olevi offline-teavituse</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Eemaldab allriba, mis kuvab teated \"Puudub ühendus\", \"Halv ühendus\" või \"Uuesti võrgus\", ning offline-teavituse, mis viitab allalaadimistele</string>
   <string name="morphe_music_hide_list_shelves_title">Peida loendiriiulid</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Eemaldab vertikaalsed laulude ja loendite read avalehe ja sirvimise voogudest</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Laulusõnade paneel</string>

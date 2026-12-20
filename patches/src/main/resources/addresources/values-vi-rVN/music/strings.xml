@@ -201,6 +201,9 @@ Xuất: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Ẩn \"Nhạc đã thích\" trong tab Thư viện</string>
   <string name="morphe_music_hide_library_artists_title">Ẩn nghệ sĩ</string>
   <string name="morphe_music_hide_library_artists_summary">Ẩn các nghệ sĩ trong tab Thư viện</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Ẩn thanh \'Không có kết nối\'</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Ẩn thanh trạng thái kết nối và thông báo ngoại tuyến ở cuối màn hình</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Loại bỏ thanh dưới cùng hiển thị Không có kết nối, Kết nối kém hoặc Đã trực tuyến trở lại, và thông báo ngoại tuyến dẫn đến mục tải xuống</string>
   <string name="morphe_music_hide_list_shelves_title">Ẩn kệ dạng danh sách</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Loại bỏ các hàng bài hát và danh sách phát theo chiều dọc khỏi nguồn cấp dữ liệu trang chủ và duyệt</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Bảng lời nhạc</string>

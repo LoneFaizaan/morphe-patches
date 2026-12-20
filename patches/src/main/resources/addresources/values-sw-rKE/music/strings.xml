@@ -201,6 +201,9 @@ Folda ya usadirishaji: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Huficha \'Muziki unaopendwa\' kwenye tab ya Maktaba</string>
   <string name="morphe_music_hide_library_artists_title">Ficha wasanii</string>
   <string name="morphe_music_hide_library_artists_summary">Huficha wasanii katika tabo ya Maktaba</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Ficha upau wa \'Hakuna muunganisho\'</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Huficha upau wa hali ya muunganisho na kidokezo cha nje ya mtandao chini ya skrini</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Huondoa upau wa chini unaoonyesha Hakuna muunganisho, Muunganisho mbaya au Imerejea mtandaoni, na kidokezo cha nje ya mtandao kinachoelekeza kwenye pakua</string>
   <string name="morphe_music_hide_list_shelves_title">Ficha rafu za orodha</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Huondoa safu za wima za nyimbo na orodha za uchukuaji kutoka kwenye feed za nyumbani na za kuvinjari</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Paneli ya mashairi</string>

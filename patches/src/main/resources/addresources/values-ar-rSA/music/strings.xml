@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">يخفي \"موسيقى أعجبتك\" في علامة تبويب المكتبة</string>
   <string name="morphe_music_hide_library_artists_title">إخفاء الفنانين</string>
   <string name="morphe_music_hide_library_artists_summary">إخفاء الفنانين في علامة تبويب المكتبة</string>
+  <string name="morphe_music_hide_no_connection_bar_title">إخفاء شريط \"لا يوجد اتصال\"</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">يخفي شريط حالة الاتصال وتنبيه عدم الاتصال في أسفل الشاشة</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">يزيل الشريط السفلي الذي يظهر \"لا يوجد اتصال\" أو \"اتصال ضعيف\" أو \"متصل الآن\"، وتنبيه عدم الاتصال الذي يؤدي إلى التنزيلات</string>
   <string name="morphe_music_hide_list_shelves_title">إخفاء رفوف القائمة</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">يزيل صفوف الأغاني وقوائم التشغيل العمودية من موجز الصفحة الرئيسية والتصفح</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">لوحة كلمات الأغنية</string>

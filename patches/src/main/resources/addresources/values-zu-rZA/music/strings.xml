@@ -201,6 +201,9 @@ Ifolder yokuthumela: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Kufihla \'umculo othandwayo\' kuthabu ye-Library</string>
   <string name="morphe_music_hide_library_artists_title">Fihla abaculi</string>
   <string name="morphe_music_hide_library_artists_summary">Kufihla abaculi kuthebula leLibrary</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Fihla ibha le-\'Ayikho uxhumano\'</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Ifihla ibha yesimo sokuxhumana nomyalelo wokungabi ku-inthanethi phansi kwesikrini</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Isusa ibha yaphansi ekhombisa ukuthi Ayikho uxhumano, Uxhumano olubi noma Buyele ku-inthanethi, nomyalelo wokungabi ku-inthanethi oxhumela ekulandeleni</string>
   <string name="morphe_music_hide_list_shelves_title">Fihla ama-shelf ohlukaniswe ngohlu</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Isusa imigqa yezingoma nohlelo lwezingoma oluphakathi kuma-feed ekhaya naku-browse</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Iphandeli lamazwi omculo</string>

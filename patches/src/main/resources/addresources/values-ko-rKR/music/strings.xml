@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">보관함 탭에서 \'좋아요 표시한 음악\'을 숨깁니다</string>
   <string name="morphe_music_hide_library_artists_title">아티스트 숨기기</string>
   <string name="morphe_music_hide_library_artists_summary">보관함 탭에서 아티스트를 숨깁니다</string>
+  <string name="morphe_music_hide_no_connection_bar_title">\'연결 없음\' 바 숨기기</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">화면 하단의 연결 상태 바와 오프라인 안내 문구를 숨깁니다</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">연결 없음, 연결 불안정 또는 다시 온라인 상태가 됨을 표시하는 하단 바와 다운로드로 연결되는 오프라인 안내 문구를 제거합니다</string>
   <string name="morphe_music_hide_list_shelves_title">리스트 선반 숨기기</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">홈 및 탐색 피드에서 세로형 곡 및 재생 목록 행을 제거합니다</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">가사 패널</string>

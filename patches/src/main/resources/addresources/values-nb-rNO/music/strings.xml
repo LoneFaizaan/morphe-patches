@@ -201,6 +201,9 @@ Eksportmappe: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Skjuler \"Likt musikk\" i Bibliotek-fanen</string>
   <string name="morphe_music_hide_library_artists_title">Skjul artister</string>
   <string name="morphe_music_hide_library_artists_summary">Skjuler artister i Bibliotek-fanen</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Skjul \"Ingen tilkobling\"-linje</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Skjuler linjen for tilkoblingsstatus og frakoblet-meldingen nederst på skjermen</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Fjerner den nederste linjen som viser Ingen tilkobling, Dårlig tilkobling eller Tilkoblet igjen, samt frakoblet-meldingen som lenker til nedlastinger</string>
   <string name="morphe_music_hide_list_shelves_title">Skjul listevisning hyller</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Fjerner vertikale rader med sanger og spillelister fra hjem- og utforsk-feedene</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Tekstpanel</string>

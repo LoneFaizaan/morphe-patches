@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Felur \"Líkuð lög\" í safnasýningunni</string>
   <string name="morphe_music_hide_library_artists_title">Fela listamenn</string>
   <string name="morphe_music_hide_library_artists_summary">Felur listamena í Library-flipanum</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Fela \"Engin tenging\"-slasa</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Felur tengingarstöðuslasann og upplýsingar um ólínustöðu neðst á skjá</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Fjarlægir neðrislasann sem sýnir Engin tenging, Slæm tenging eða Aftur á netinu, og upplýsingar um ólínustöðu sem tengjast niðurhöldum</string>
   <string name="morphe_music_hide_list_shelves_title">Fela listaraðir</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Fjarlægir lóðréttar rásir fyrir lagi og spilalista af heima- og skoðunarsýnum</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Textaspjald</string>

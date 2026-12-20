@@ -201,6 +201,9 @@ Fillteán easpórtála: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Folaíonn sé \'Ceol ar thaitin leat\' sa chluaisín Leabharlann</string>
   <string name="morphe_music_hide_library_artists_title">Folaigh ealaionair</string>
   <string name="morphe_music_hide_library_artists_summary">Folaíonn sé ealaionair sa chluaisín Leabharlann</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Cealgaigh barra \"Níl ceangal\"</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Cealgaíonn sé barra staid na gceangail agus an luachrú aslíine ag bun an scáile</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Baineann sé an barra bunúsach a thaispeánann Níl ceangal, Ceangal drochphátrún nó Ar ais ar líne, agus an luachrú aslíine a nascann go dtí íoslódálacha</string>
   <string name="morphe_music_hide_list_shelves_title">Folaigh seilfeanna liosta</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Baineann sé sraitheanna ingearacha d’amhráin agus de sheinmliostaí ó na fothaí baile agus brabhsála</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Painéal liricí</string>

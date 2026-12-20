@@ -201,6 +201,9 @@ Exportordner: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Blendet \"Gelikte Musik\" im Tab Mediathek aus</string>
   <string name="morphe_music_hide_library_artists_title">Künstler ausblenden</string>
   <string name="morphe_music_hide_library_artists_summary">Blendet Künstler im Tab Mediathek aus</string>
+  <string name="morphe_music_hide_no_connection_bar_title">\"Keine Verbindung\"-Leiste ausblenden</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Blendet die Leiste für den Verbindungsstatus und die Offline-Aufforderung am unteren Bildschirmrand aus</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Entfernt die untere Leiste, die \"Keine Verbindung\", \"Schlechte Verbindung\" oder \"Wieder online\" anzeigt, sowie die Offline-Aufforderung, die zu den Downloads verlinkt</string>
   <string name="morphe_music_hide_list_shelves_title">Listen-Regale ausblenden</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Entfernt vertikale Song- und Playlist-Reihen aus den Home- und Browse-Feeds</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Songtext-Fenster</string>

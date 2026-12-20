@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Сангийн таб дээрх \'Таалагдсан хөгжим\'-ийг нууна</string>
   <string name="morphe_music_hide_library_artists_title">Уран бүтээлчдийг нуух</string>
   <string name="morphe_music_hide_library_artists_summary">Сан хэсэг дээрх уран бүтээлчдийг нуух</string>
+  <string name="morphe_music_hide_no_connection_bar_title">\'Холболтгүй\' зургийг нуух</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Дэлгэцийн доод хэсэгт байрлах холболтын төлөвийн зургийг болон офлайн сануулгыг нуух болно</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Холболтгүй, Муу холболт эсвэл Дахин холбогдсон гэсэн мэдээллийг харуулдаг доод хэсгийн зураг болон татаж авах хэсэг рүү холбогддог офлайн сануулгыг устгана</string>
   <string name="morphe_music_hide_list_shelves_title">Жагсаалтын тавиурыг нуух</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Нүүр хуудас болон хайх feed-ээс босоо дуу болон тоглуулах жагсаалтын мөрүүдийг устгана</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Дууны үгний хэсэг</string>

@@ -201,6 +201,9 @@ Eksportermappe: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Skjuler \'Liked musik\' i biblioteksfanen</string>
   <string name="morphe_music_hide_library_artists_title">Skjul kunstnere</string>
   <string name="morphe_music_hide_library_artists_summary">Skjuler kunstnere i fanen Bibliotek</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Skjul bjælke for \"Ingen forbindelse\"</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Skjuler bjælken for forbindelsesstatus og offline-prompten nederst på skærmen</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Fjerner den nederste bjælke, der viser Ingen forbindelse, Dårlig forbindelse eller Online igen, samt offline-prompten, der linker til downloads</string>
   <string name="morphe_music_hide_list_shelves_title">Skjul listehylder</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Fjerner lodrette rækker med sange og spillelister fra hjemme- og gennemse-feeds</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Tekstpanel</string>

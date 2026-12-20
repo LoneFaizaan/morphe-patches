@@ -201,6 +201,9 @@ Uitvoergids: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Steek \'Gelike musiek\' in die Biblioteek-tab weg</string>
   <string name="morphe_music_hide_library_artists_title">Verberg kunstenaars</string>
   <string name="morphe_music_hide_library_artists_summary">Verberg kunstenaars in die Biblioteek-tab</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Steek \'Geen konneksie\' balk weg</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Steek die konneksiestatusbalk en die vanlyn-aanwysing onderaan die skerm weg</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Verwyder die onderste balk wat Geen konneksie, Swak konneksie of Weer aanlyn wys, asook die vanlyn-aanwysing wat na aflaaiings skakel</string>
   <string name="morphe_music_hide_list_shelves_title">Verberg lys-rakke</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Verwyder vertikale liedjie- en spelysierye vanaf die tuis- en blader-feeds</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Lirieke paneel</string>

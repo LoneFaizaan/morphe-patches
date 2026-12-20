@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">በላይብረሪው ታብ ውስጥ \'የተወደዱ ሙዚቃዎች\'ን ይደብቃል</string>
   <string name="morphe_music_hide_library_artists_title">አርቲስቶችን ደብቅ</string>
   <string name="morphe_music_hide_library_artists_summary">በላይብረሪው ታብ ውስጥ አርቲስቶችን ይደብቃል</string>
+  <string name="morphe_music_hide_no_connection_bar_title">\'ግንኙነት የለም\' የሚለውን ባር ደብቅ</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">የግንኙነት ሁኔታ ባሩን እና በስክሪኑ ግርጌ የሚገኘውን የጥራት ማሳሰቢያ ይደብቃል</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">ግንኙነት የለም፣ ደካማ ግንኙነት ወይም ወደ መስመር ተመልሷል የሚለውን የሚያሳየውን የታችኛው ባር እና ወደ ዳውንሎድ የሚመራውን የጥራት ማሳሰቢያ ያስወግዳል</string>
   <string name="morphe_music_hide_list_shelves_title">የዝርዝር መደርደሪያዎችን ደብቅ</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">ቁመታዊ የዘፈን እና የፕሌይሊስት ረድፎችን ከቤት እና ከሰርች ፊዶች ላይ ያስወግዳል</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">የግጥሞች ፓነል</string>

@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Απόκρυψη της ενότητας \'Αγαπημένη μουσική\' στην καρτέλα Βιβλιοθήκη</string>
   <string name="morphe_music_hide_library_artists_title">Απόκρυψη καλλιτεχνών</string>
   <string name="morphe_music_hide_library_artists_summary">Απόκρυψη καλλιτεχνών στην καρτέλα Βιβλιοθήκη</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Απόκρυψη μπάρας \"Χωρίς σύνδεση\"</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Απόκρυψη της μπάρας κατάστασης σύνδεσης και της ειδοποίησης εκτός σύνδεσης στο κάτω μέρος της οθόνης</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Αφαιρεί την κάτω μπάρα που εμφανίζει τα μηνύματα Χωρίς σύνδεση, Κακή σύνδεση ή Επιστροφή στο διαδίκτυο, καθώς και την ειδοποίηση εκτός σύνδεσης που οδηγεί στις λήψεις</string>
   <string name="morphe_music_hide_list_shelves_title">Απόκρυψη ραφιών λίστας</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Αφαιρεί τις κάθετες σειρές τραγουδιών και λιστών αναπαραγωγής από τα feed αρχικής σελίδας και περιήγησης</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Πίνακας στίχων</string>

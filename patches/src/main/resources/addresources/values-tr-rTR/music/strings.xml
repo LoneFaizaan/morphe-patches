@@ -201,6 +201,9 @@ Dışa aktarma klasörü: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Kütüphane sekmesindeki \'Beğenilen müzikler\'i gizler</string>
   <string name="morphe_music_hide_library_artists_title">Sanatçıları gizle</string>
   <string name="morphe_music_hide_library_artists_summary">Kitaplık sekmesindeki sanatçıları gizler</string>
+  <string name="morphe_music_hide_no_connection_bar_title">\'Bağlantı yok\' çubuğunu gizle</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Ekranın altındaki bağlantı durumu çubuğunu ve çevrimdışı uyarısını gizler</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Bağlantı yok, Kötü bağlantı veya Tekrar çevrimiçi olduğunu gösteren alt çubuğu ve indirmelere yönlendiren çevrimdışı uyarısını kaldırır</string>
   <string name="morphe_music_hide_list_shelves_title">Liste rafını gizle</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Ana sayfa ve göz atma akışlarındaki dikey şarkı ve oynatma listesi satırlarını kaldırır</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Şarkı Sözü Paneli</string>

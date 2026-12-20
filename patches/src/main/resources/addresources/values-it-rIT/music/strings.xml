@@ -201,6 +201,9 @@ Cartella di esportazione: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Nasconde \"Brani che ti piacciono\" nella scheda Libreria</string>
   <string name="morphe_music_hide_library_artists_title">Nascondi artisti</string>
   <string name="morphe_music_hide_library_artists_summary">Nasconde gli artisti nella scheda Libreria</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Nascondi barra \"Nessuna connessione\"</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Nasconde la barra di stato della connessione e l\'avviso offline in fondo allo schermo</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Rimuove la barra inferiore che mostra Nessuna connessione, Connessione scarsa o Di nuovo online, e l\'avviso offline che rimanda ai download</string>
   <string name="morphe_music_hide_list_shelves_title">Nascondi sezioni a elenco</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Rimuove le righe verticali di brani e playlist dai feed home e scoperta</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Pannello testi</string>

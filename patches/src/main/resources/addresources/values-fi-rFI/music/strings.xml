@@ -201,6 +201,9 @@ Vientikansio: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Piilottaa \"Tykäty musiikki\" -osion Kirjasto-välilehdeltä</string>
   <string name="morphe_music_hide_library_artists_title">Piilota artistit</string>
   <string name="morphe_music_hide_library_artists_summary">Piilottaa artistit Kirjasto-välilehdeltä</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Piilota \"Ei yhteyttä\" -palkki</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Piilottaa yhteystilan palkin ja offline-kehotteen näytön alareunasta</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Poistaa alareunan palkin, joka näyttää tilat Ei yhteyttä, Huono yhteys tai Takaisin verkossa, sekä latauksiin linkittävän offline-kehotteen</string>
   <string name="morphe_music_hide_list_shelves_title">Piilota luettelohyllyt</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Poistaa pystysuuntaiset kappale- ja soittolistarivit aloitus- ja selaussyötteistä</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Lyriikkapaneeli</string>

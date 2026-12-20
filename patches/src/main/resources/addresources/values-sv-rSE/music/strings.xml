@@ -201,6 +201,9 @@ Exportmapp: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Döljer \"Musik jag gillar\" i fliken Bibliotek</string>
   <string name="morphe_music_hide_library_artists_title">Dölj artister</string>
   <string name="morphe_music_hide_library_artists_summary">Döljer artister i fliken Bibliotek</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Dölj fältet \"Ingen anslutning\"</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Döljer fältet för anslutningsstatus och offline-meddelandet längst ner på skärmen</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Tar bort det nedre fältet som visar Ingen anslutning, Dålig anslutning eller Online igen, samt offline-meddelandet som länkar till nedladdningar</string>
   <string name="morphe_music_hide_list_shelves_title">Dölj listhyllor</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Tar bort vertikala rader med låtar och spellistor från hem- och utforskaflödena</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Sångtextpanel</string>

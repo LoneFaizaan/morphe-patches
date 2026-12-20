@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Китепкана өтмөгүндө \"Жаккан музыкаларды\" жашырат</string>
   <string name="morphe_music_hide_library_artists_title">Артисттерди жашыруу</string>
   <string name="morphe_music_hide_library_artists_summary">Китепкана өтмөгүндөги артисттерди жашырат</string>
+  <string name="morphe_music_hide_no_connection_bar_title">\"Байланыш жок\" панелин жашыруу</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Экрандын төмөнкү жагындагы байланыш статусунун панелин жана офлайн билдирүүсүн жашырат</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Байланыш жок, байланыш начар же кайра байланышты алды дегенди көрсөткөн төмөнкү панелди жана жүктөөлөргө шилтеме берген офлайн билдирүүсүн алып салат</string>
   <string name="morphe_music_hide_list_shelves_title">Тизме текшерлерин жашыруу</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Башкы жана издөө ленталарынан ырлардын жана плейлисттердин вертикалдуу катарларын алып салат</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Лирика панели</string>

@@ -201,6 +201,9 @@ Priečinok na export: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Skryje \"Obľúbenú hudbu\" na karte Knihovňa</string>
   <string name="morphe_music_hide_library_artists_title">Skryť interpretov</string>
   <string name="morphe_music_hide_library_artists_summary">Skryje interpretov na karte Knihovňa</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Skryť lištu „Žiadne pripojenie“</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Skryje lištu stavu pripojenia a offline výzvu v spodnej časti obrazovky</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Odstráni spodnú lištu, ktorá zobrazuje Žiadne pripojenie, Slabé pripojenie alebo Opäť online, a offline výzvu s odkazom na sťahovania</string>
   <string name="morphe_music_hide_list_shelves_title">Skryť zoznamové poličky</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Odstráni vertikálne riadky skladieb a zoznamov skladieb z domovského feedu a feedu prehliadania</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Panel s textom piesne</string>

@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">מסתיר את \'מוזיקה שאהבתי\' בלשונית הספרייה</string>
   <string name="morphe_music_hide_library_artists_title">הסתר אמנים</string>
   <string name="morphe_music_hide_library_artists_summary">מסתיר אמנים בלשונית הספרייה</string>
+  <string name="morphe_music_hide_no_connection_bar_title">הסתר את סרגל \'אין חיבור\'</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">מסתיר את סרגל מצב החיבור ואת ההודעה על מצב לא מקוון בתחתית המסך</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">מסיר את הסרגל התחתון המציג אין חיבור, חיבור גרוע או חזרה למצב מקוון, ואת ההודעה על מצב לא מקוון המקשרת להורדות</string>
   <string name="morphe_music_hide_list_shelves_title">הסתר מדפים ברשימה</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">מסיר שורות אנכיות של שירים ופלייליסטים מפידי הבית והעיון</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">פאנל מילים</string>

@@ -201,6 +201,9 @@ Dossier d'exportation : %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Masque \'Musique \"J\'aime\"\' dans l\'onglet \'Bibliothèque\'</string>
   <string name="morphe_music_hide_library_artists_title">Masquer les artistes</string>
   <string name="morphe_music_hide_library_artists_summary">Masque les artistes dans l\'onglet \'Bibliothèque\'</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Masquer la barre \'Aucune connexion\'</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Masque la barre d\'état de connexion ainsi que l\'invite indiquant que vous êtes hors ligne en bas de l\'écran</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Supprime la barre inférieure affichant les messages \'Aucune connexion\', \'Connexion instable\' ou \'De nouveau connecté à Internet\', ainsi que l\'invite hors ligne renvoyant vers les téléchargements</string>
   <string name="morphe_music_hide_list_shelves_title">Masquer les étagères de listes</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Supprime les rangées verticales de chansons et de playlist des flux d\'accueil et de découverte</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Panneau des paroles</string>

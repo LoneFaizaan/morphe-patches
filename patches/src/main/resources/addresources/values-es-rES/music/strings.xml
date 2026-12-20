@@ -201,6 +201,9 @@ Carpeta de exportación: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Oculta \"Música que me gusta\" en la pestaña Biblioteca</string>
   <string name="morphe_music_hide_library_artists_title">Ocultar artistas</string>
   <string name="morphe_music_hide_library_artists_summary">Oculta los artistas en la pestaña Biblioteca</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Ocultar barra de \"Sin conexión\"</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Oculta la barra de estado de conexión y el aviso de modo offline en la parte inferior de la pantalla</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Elimina la barra inferior que muestra Sin conexión, Mala conexión o Volviendo a estar en línea, y el aviso de modo offline que enlaza a las descargas</string>
   <string name="morphe_music_hide_list_shelves_title">Ocultar estanterías en lista</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Elimina las filas verticales de canciones y listas de reproducción de los feeds de inicio y exploración</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Panel de letras</string>

@@ -76,7 +76,7 @@ Second \"item\" text"</string>
   <string name="morphe_cast_ad_free_stop">キャストを停止</string>
   <string name="morphe_disable_tv_autoconnect_title">TVへの自動接続を無効にする</string>
   <string name="morphe_disable_tv_autoconnect_summary">同じアカウントで動画を再生しているTVにアプリが自動的に接続しなくなり、TVのリモコンも開かなくなります</string>
-  <string name="morphe_restore_old_cast_behavior_title">以前のCast動作を復元する</string>
+  <string name="morphe_restore_old_cast_behavior_title">以前のキャストの挙動を復元</string>
   <string name="morphe_restore_old_cast_behavior_summary">キャスト セッションは、別の動画を選択したりプレーヤーを閉じたりしても接続されたままになるため、テレビで動画の再生が継続されます</string>
   <!-- interaction.channelsearch.channelSearchPatch -->
   <string name="morphe_channel_search_title">チャンネル内を検索</string>
@@ -148,7 +148,7 @@ Second \"item\" text"</string>
   <string name="morphe_disable_chapter_skip_double_tap_summary">チャプターをスキップする、二本指でのダブルタップ ジェスチャーを無効にします。このジェスチャーが有効の場合、一本指でのダブルタップ ジェスチャーが二本指だと誤認識され、意図せずチャプターをスキップしてしまう場合があります</string>
   <!-- interaction.doubletap.doubleTapLengthPatch -->
   <!-- interaction.downloads.downloadsPatch -->
-  <string name="morphe_download_force_4k_summary">YouTubeがこのデバイスで再生できないと判断した場合でも、1440pおよび4Kでのダウンロードを可能にします</string>
+  <string name="morphe_download_force_4k_summary">YouTube がこのデバイスでは再生できないと判断した場合でも、1440p および 4K でのダウンロードを可能にします</string>
   <string name="morphe_download_audio_language_title">優先ダウンロード音声言語</string>
   <string name="morphe_download_audio_language_summary">この言語の音声トラックがないビデオは、デフォルトのトラックが保存されます</string>
   <string name="morphe_download_audio_language_summary_default">ビデオのデフォルト音声トラックが保存されます</string>
@@ -824,6 +824,8 @@ Second \"item\" text"</string>
 [字幕 Cookie] を設定する必要があります"</string>
   <!-- layout.captions.captionsPatch -->
   <string name="morphe_captions_screen_title">字幕</string>
+  <string name="morphe_captions_enabled_title">Morpheのキャプションを使用する</string>
+  <string name="morphe_captions_enabled_summary">オフにすると、YouTube内蔵のキャプションおよび文字起こしコントロールが使用されます。設定は保存されます</string>
   <string name="morphe_captions_advanced_title">高度な設定</string>
   <string name="morphe_captions_advanced_summary">Cookie と文字起こしのオプション</string>
   <string name="morphe_captions_languages_title">言語と翻訳</string>
@@ -873,11 +875,11 @@ CCボタンは現在の動画の表示設定を変更します。次の動画に
 
 タイミングが許す限り、テキストを削除したり選択したフォントサイズを小さくしたりすることなく、ブロックは2行以内に収まります。アップロードされた字幕は元のレイアウトが保持されます。"</string>
   <string name="morphe_captions_about_appearance_title">外観とレイアウト</string>
-  <string name="morphe_captions_about_appearance_summary">"プレイヤーメニューで「字幕のカスタマイズ」または「サイズとスタイル」を開いてください。変更は自動的に保存されます。シングルプロファイルとバイリンガルプロファイルは独立しています。バイリンガルの場合は、共通のスタイルを使用するか、主言語と補助言語を個別にカスタマイズしてください。間隔と表示順序は共通のままです。
+  <string name="morphe_captions_about_appearance_summary">"プレーヤーメニューで「キャプションのカスタマイズ」または「サイズとスタイル」を開いてください。変更は自動的に保存されます。シングルおよびバイリンガルプロファイルは独立しています。バイリンガルの場合は、共有スタイルを使用するか、「メイン」と「サブ」を個別にカスタマイズしてください。間隔と表示順序は共有されたままになります
 
-サイズ、フォント、色、不透明度、テキストのエッジ、背景を調整できます。「幅を自動的に調整」では、サポートされているStableブロックに対して読みやすい幅が選択されます。「幅を手動で設定」では最大値を設定します。「位置を自動的に調整」では、プレイヤーの配置を維持します。「位置を手動で設定」では、フルスクリーンの黒帯を含むプレイヤーの安全領域内で通常の字幕を移動させることができます。自動制御をオフにすると、最後に設定した手動値に戻ります。
+サイズ、フォント、色、不透明度、テキストの縁取り、背景を調整できます。「幅を自動調整」を選択すると、サポートされているStableブロックに読みやすい幅が選択されます。「幅を手動設定」すると最大幅が設定されます。「位置を自動調整」すると、プレーヤーの配置が維持されます。「位置を手動設定」すると、フルスクリーンの黒い帯を含む、プレーヤーのセーフエリア内で通常のキャプションを移動できます。自動コントロールをオフにすると、前回の手動設定値に復元されます
 
-これらのプロファイルはAndroidの字幕設定とは独立しています。パブリッシャーによる配置が優先される場合があります。「リセット」では、プロファイルに適切な適用範囲を選択できます"</string>
+代わりに、両方の言語にAndroidのキャプションスタイルを使用することもできます。Morpheのプロファイルは保存されたままになります。配信者の配置が優先される場合があります。「リセット」では、プロファイルに適した範囲を選択できます"</string>
   <string name="morphe_captions_about_publisher_title">配信者のフォーマット</string>
   <string name="morphe_captions_about_publisher_summary">"サポートされているアップロード済み字幕は、フォント、相対的なテキストサイズ、色、透明度、背景、テキストのエッジ、および配置（1行内の差異を含む）が保持されます。ルビ、縦書き、回転文字、および詰め込みテキストは、サポートされている組み合わせについて保持されます。
 
@@ -902,6 +904,10 @@ CCボタンは現在の動画の表示設定を変更します。次の動画に
   <string name="morphe_caption_scale_title">字幕サイズ</string>
   <string name="morphe_caption_scale_summary">単一言語および二ヶ国語字幕に適用されます</string>
   <string name="morphe_caption_appearance_group_title">外観と動作</string>
+  <string name="morphe_caption_appearance_use_android_style">Androidのキャプションスタイルを使用する</string>
+  <string name="morphe_caption_appearance_android_summary">両方の言語にデバイスのキャプションスタイルが適用されます</string>
+  <string name="morphe_caption_appearance_android_settings">Androidの字幕設定</string>
+  <string name="morphe_caption_appearance_android_unavailable">Androidの字幕設定を開けませんでした</string>
   <string name="morphe_caption_appearance_editor_title">字幕のカスタマイズ</string>
   <string name="morphe_caption_width_title">幅</string>
   <string name="morphe_caption_size_slider_title">サイズ</string>
@@ -1019,12 +1025,12 @@ CCボタンは現在の動画の表示設定を変更します。次の動画に
   <string name="morphe_transcript_search_flyout_summary">動画プレーヤーメニューに「文字起こしを検索」アイテムを追加します</string>
   <string name="morphe_transcript_search_menu_title">文字起こしを検索</string>
   <string name="morphe_transcript_search_hint">話された言葉を検索</string>
-  <string name="morphe_transcript_search_line_one">1行</string>
+  <string name="morphe_transcript_search_line_one">1 行</string>
   <string name="morphe_transcript_search_line_many">%s行</string>
   <string name="morphe_transcript_search_no_transcript">このビデオの文字起こしはありません</string>
   <string name="morphe_transcript_search_no_matches">一致する項目が見つかりませんでした</string>
   <string name="morphe_transcript_search_error">文字起こしを読み込めませんでした</string>
-  <string name="morphe_transcript_search_match_one">1件一致</string>
+  <string name="morphe_transcript_search_match_one">1 件一致</string>
   <string name="morphe_transcript_search_match_many">%s 個の一致</string>
   <string name="morphe_transcript_search_counter">%1$s / %2$s</string>
   <string name="morphe_transcript_search_open_list">一致リストを表示</string>
@@ -1117,12 +1123,12 @@ CCボタンは現在の動画の表示設定を変更します。次の動画に
   <string name="morphe_dearrow_account_titles">合計で &lt;b&gt;%s&lt;/b&gt; 個のタイトルを送信しました</string>
   <string name="morphe_dearrow_account_username_change">ここをタップしてユーザー名を変更してください。ユーザー名は SponsorBlock と同じです</string>
   <string name="morphe_dearrow_anonymize_title">DeArrow利用の匿名化</string>
-  <string name="morphe_dearrow_anonymize_summary">リクエストに他の動画が含まれるため、DeArrowサーバーはどの動画を視聴しているか判別できなくなります。タイトルとサムネイルの読み込みが遅くなる場合があります</string>
-  <string name="morphe_dearrow_anonymize_user_dialog_message">"DeArrowはすでにプライベートです。タイトルやサムネイルを取得するために、トラッキング、クッキー、アカウントは使用しません。
+  <string name="morphe_dearrow_anonymize_summary">リクエストには他の動画も含まれているため、DeArrow サーバーではどの動画を視聴しているか判別できません。タイトルやサムネイルの読み込みに時間がかかる場合があります</string>
+  <string name="morphe_dearrow_anonymize_user_dialog_message">"DeArrowはすでにプライベートになっています。タイトルやサムネイルを取得する際、トラッキングや Cookie、アカウントは一切使用していません。
 
 この設定をオンにすると、各リクエストで他の多くの動画も同時に要求されるため、リクエスト自体からどの動画を視聴しているかがわからなくなります。
 
-その結果、各レスポンスが保持するデータ量が増えるため、タイトルとサムネイルの読み込みが遅くなる場合があります。"</string>
+その結果、各レスポンスに含まれるデータ量が増えるため、タイトルやサムネイルの読み込みに時間がかかる場合があります。"</string>
   <string name="morphe_dearrow_api_url_title">API エンドポイント</string>
   <string name="morphe_dearrow_api_url_summary">DeArrow がサムネイルのキャッシュを取得するエンドポイントの URL</string>
   <string name="morphe_dearrow_casual_mode_title">カジュアル モード</string>
@@ -1505,10 +1511,8 @@ Automotive レイアウト
   <string name="morphe_hide_comments_menu_button_summary">各コメントの右端に表示される 3 点メニューボタンを非表示にします</string>
   <string name="morphe_hide_comments_none_yet_title">「まだコメントはありません」のプレビューを非表示</string>
   <string name="morphe_hide_comments_preview_comment_title">コメントのプレビューを非表示</string>
-  <string name="morphe_hide_comments_preview_comment_summary">コメント欄を開く前に動画の下に表示される、コメントのプレビューを非表示にします</string>
   <string name="morphe_hide_comments_preview_comment_cards_title">コメントのプレビュー表示と切り替え機能を無効化</string>
   <string name="morphe_hide_comments_preview_comment_cards_summary">コメント セクションの、コメントのプレビューなどの表示機能と切り替え機能 (横スワイプ欄) を無効にし、セクションの縦幅を縮小して表示します</string>
-  <string name="morphe_hide_comments_preview_comment_hidden">Morphe によってコメントが非表示になりました</string>
   <string name="morphe_hide_comments_section_title">コメント セクションを非表示</string>
   <string name="morphe_hide_comments_section_in_home_feed_title">ホームフィードでのコメント欄を非表示</string>
   <string name="morphe_hide_comments_topics_title">「トピック」を非表示</string>
@@ -2160,11 +2164,11 @@ AI について扱っているだけのチャンネルや、動画の一部に A
   <string name="morphe_aislist_submit_already_blocklisted">このチャンネルは、すでに AiSList のブロックリストに登録されています</string>
   <string name="morphe_aislist_submit_already_warnlisted">このチャンネルは、すでに AiSList の要注意リストに登録されています</string>
   <string name="morphe_aislist_submit_category_title">AI チャンネルを報告</string>
-  <string name="morphe_aislist_submit_failed">AiSListを利用できません。後でもう一度お試しください</string>
+  <string name="morphe_aislist_submit_failed">AiSList は現在利用できません。後ほどもう一度お試しください</string>
   <string name="morphe_aislist_submit_failed_channel">この動画のチャンネルが見つかりませんでした</string>
-  <string name="morphe_aislist_submit_failed_conflict">AiSListは報告を保存できませんでした。後でもう一度お試しください</string>
+  <string name="morphe_aislist_submit_failed_conflict">AiSList でレポートを保存できませんでした。後ほどもう一度お試しください</string>
   <string name="morphe_aislist_submit_failed_rate_limit">短時間に送信された報告が多すぎます。後でもう一度お試しください</string>
-  <string name="morphe_aislist_submit_failed_rejected">AiSListは報告を拒否しました</string>
+  <string name="morphe_aislist_submit_failed_rejected">AiSList はレポートを却下しました</string>
   <string name="morphe_aislist_submit_flyout_menu_title">動画のメニューに報告項目を追加</string>
   <string name="morphe_aislist_submit_flyout_menu_summary">動画を投稿したチャンネルを AiSList に報告する項目を、動画のフライアウト メニューに追加します</string>
   <string name="morphe_aislist_submit_no_username">チャンネルを報告するには、[AI チャンネル フィルタ] の [報告者名] を設定してください</string>
@@ -2405,7 +2409,7 @@ AI について扱っているだけのチャンネルや、動画の一部に A
   <string name="morphe_feed_channels_category_title">チャンネル</string>
   <string name="morphe_feed_banners_category_title">バナーとプロンプト</string>
   <string name="morphe_feed_thumbnails_category_title">サムネイル</string>
-  <string name="morphe_feed_video_menu_category_title">ビデオメニュー</string>
+  <string name="morphe_feed_video_menu_category_title">動画のメニュー</string>
   <string name="morphe_feed_posts_category_title">投稿</string>
   <string name="morphe_feed_playlists_category_title">再生リスト</string>
   <string name="morphe_shorts_player_screen_title">ショート プレーヤー</string>

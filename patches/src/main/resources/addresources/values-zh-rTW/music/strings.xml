@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">在「媒體庫」分頁中隱藏「喜歡的音樂」</string>
   <string name="morphe_music_hide_library_artists_title">隱藏藝人</string>
   <string name="morphe_music_hide_library_artists_summary">隱藏「媒體庫」分頁中的藝人</string>
+  <string name="morphe_music_hide_no_connection_bar_title">隱藏「無網路連線」列</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">隱藏螢幕底部的連線狀態列和離線提示</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">移除顯示「無網路連線」、「連線不良」或「已恢復連線」的底部列，以及連結至下載內容的離線提示</string>
   <string name="morphe_music_hide_list_shelves_title">隱藏列表區塊</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">從首頁和瀏覽 feed 中移除垂直的歌曲和播放清單列</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">歌詞面板</string>

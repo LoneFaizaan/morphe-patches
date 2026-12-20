@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">ເຊື່ອງ \'ເພງທີ່ມັກ\' ໃນແທັບຄັງເກັບ</string>
   <string name="morphe_music_hide_library_artists_title">ເຊື່ອງສິລະປິນ</string>
   <string name="morphe_music_hide_library_artists_summary">ເຊື່ອງສິລະປິນໃນແຖບຫໍສະໝຸດ</string>
+  <string name="morphe_music_hide_no_connection_bar_title">ເຊື່ອງແຖບ \'ບໍ່ມີການເຊື່ອມຕໍ່\'</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">ເຊື່ອງແຖບສະຖານະການເຊື່ອມຕໍ່ ແລະ ຂໍ້ຄວາມແຈ້ງເຕືອນແບບອອຟລາຍຢູ່ທາງລຸ່ມຂອງໜ້າຈໍ</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">ລຶບແຖບລຸ່ມທີ່ສະແດງ ບໍ່ມີການເຊື່ອມຕໍ່, ການເຊື່ອມຕໍ່ບໍ່ດີ ຫຼື ກັບຄືນສູ່ອອນລາຍ, ແລະ ຂໍ້ຄວາມແຈ້ງເຕືອນແບບອອຟລາຍທີ່ເຊື່ອມໄປຫາການດາວໂຫຼດ</string>
   <string name="morphe_music_hide_list_shelves_title">ເຊື່ອງຊັ້ນແບບລາຍການ</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">ລຶບແຖວເພງ ແລະ ລາຍການຫຼິ້ນແບບແນວຕັ້ງ ອອກຈາກ feed ໜ້າຫຼັກ ແລະ ໜ້າຄົ້ນຫາ</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">ແຜງເນື້ອເພງ</string>

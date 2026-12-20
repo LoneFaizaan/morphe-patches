@@ -201,6 +201,9 @@ Eksportavimo aplankas: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Slėpia „Patikusią muziką“ bibliotekos skirtyvėje</string>
   <string name="morphe_music_hide_library_artists_title">Slėpti atlikėjus</string>
   <string name="morphe_music_hide_library_artists_summary">Slėpia atlikėjus „Biblioteka“ skirtyvėje</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Slėpti „Нет ryšio“ juostą</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Slėpia ryšio būsenos juostą ir pranešimą apie atjungimą ekrano apačioje</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Pašalina apačios juostą, kurioje rodoma „Нет ryšio“, „Blogas ryšys“ arba „Vėl prijungta“, bei pranešimą apie atjungimą su nuorodą į atsisiuntimus</string>
   <string name="morphe_music_hide_list_shelves_title">Slėpti sąrašo lentynas</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Pašalina vertikalias dainų ir grosčių eiles iš pagrindinės ir naršymo srautų</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Dainų tekstų skydelis</string>

@@ -201,6 +201,9 @@ Export folder: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Itatago ang \'Liked music\' sa tab ng Library</string>
   <string name="morphe_music_hide_library_artists_title">Itago ang mga artist</string>
   <string name="morphe_music_hide_library_artists_summary">Itinatago ang mga artist sa tab ng Library</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Itago ang bar na \'Walang koneksyon\'</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Itinatago ang connection status bar at ang offline prompt sa ibaba ng screen</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Inaalis ang bottom bar na nagpapakita ng Walang koneksyon, Masamang koneksyon o Balik na online, at ang offline prompt na nagli-link sa mga download</string>
   <string name="morphe_music_hide_list_shelves_title">Itago ang mga list shelf</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Tinatanggal ang mga vertical song at playlist row mula sa mga home at browse feed</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Panel ng liriko</string>

@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Թաքցնում է \"Հավանած երաժշտությունը\" Գրադարանի ներդիրում</string>
   <string name="morphe_music_hide_library_artists_title">Թաքցնել արտիստներին</string>
   <string name="morphe_music_hide_library_artists_summary">Թաքցնում է արտիստներին «Գրադարան» ներդիրում</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Թաքցնել \"Կապ չկա\" զուգնիշը</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Թաքցնում է կապի կարգավիճակի զուգնիշը և էկրանի ներքևի մասում գտնվող օֆլայն հուշումը</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Հեռացնում է ներքևի զուգնիշը, որը ցույց է տալիս \"Կապ չկա\", \"Վատ կապ\" կամ \"Կապը վերականգնված է\", ինչպես նաև օֆլայն հուշումը, որը հղում է ներբեռնումներին</string>
   <string name="morphe_music_hide_list_shelves_title">Թաքցնել ցուցակային դարակները</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Հեռացնում է երգերի և փլեյլիստերի ուղղահայաց տողերը գլխավոր էջի և բրաուզերի ֆիդերից</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Տեքստերի վահանակ</string>

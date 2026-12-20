@@ -201,6 +201,9 @@ Carpeta d'exportació: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Oculta \"Música amb m\'agrada\" a la pestanya de la Biblioteca</string>
   <string name="morphe_music_hide_library_artists_title">Oculta els artistes</string>
   <string name="morphe_music_hide_library_artists_summary">Oculta els artistes a la pestanya de la Biblioteca</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Ocultar la barra de \"Sense connexió\"</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Oculta la barra d\'estat de la connexió i l\'avís de mode hors line a la part inferior de la pantalla</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Elimina la barra inferior que mostra Sense connexió, Connexió deficient o Tornada en línia, i l\'avís de mode hors line que enllaça a les descàrregues</string>
   <string name="morphe_music_hide_list_shelves_title">Ocultar els estants de llista</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Elimina les files verticals de cançons i llistes de reproducció dels feeds d\'inici i de recerca</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Panell de lletres</string>

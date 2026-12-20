@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Схавае \"Падабаецца\" ва ўкладцы \"Бібліятэка\"</string>
   <string name="morphe_music_hide_library_artists_title">Схаваць выканаўцаў</string>
   <string name="morphe_music_hide_library_artists_summary">Схавае выканаўцаў ва ўкладцы \"Бібліятэка\"</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Схаваць панэль \"Немае сувязі\"</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Схавае панэль статусу сувязі і паведамленне аб аўтаномным рэжыме ў ніжняй частцы экрана</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Выдаляе ніжнюю панэль, якая паказвае «Немае сувязі», «Паганная сувязь» або «Сувязь аднаўлена», а таксама паведамленне аб аўтаномным рэжыме з спасылкай на загрузкі</string>
   <string name="morphe_music_hide_list_shelves_title">Схаваць спісавыя паліцы</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Выдаляе вертыкальныя радкі з песнямі і плэйлістамі з галоўнай старонкі і стрычкі прагляду</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Панэль тэкстаў</string>

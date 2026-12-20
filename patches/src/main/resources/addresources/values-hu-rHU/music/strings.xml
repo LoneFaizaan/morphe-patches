@@ -201,6 +201,9 @@ Export mappa: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Elrejti a \"Kedvelt dalok\" szekciót a Könyvtár fülön</string>
   <string name="morphe_music_hide_library_artists_title">Művészek elrejtése</string>
   <string name="morphe_music_hide_library_artists_summary">Elrejti a művészeket a Könyvtár fülön</string>
+  <string name="morphe_music_hide_no_connection_bar_title">\'Nincs kapcsolat\' sáv elrejtése</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Elrejti a kapcsolat állapotát jelző sávot és az offline promptot a képernyő alján</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Eltávolítja az alsó sávot, amely a Nincs kapcsolat, Gyenge kapcsolat vagy Visszatérés online állapotot jelzi, valamint az offline promptot, amely a letöltésekre mutat</string>
   <string name="morphe_music_hide_list_shelves_title">Lista polcok elrejtése</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Eltávolítja a függőleges dal- és lejátszilista-sorokat a kezdőoldal és a böngésző feedjeiből</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Szövegpanelek</string>

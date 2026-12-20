@@ -201,6 +201,9 @@ Folder de export: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Ascunde \"Muzică apreciată\" în fila Bibliotecă</string>
   <string name="morphe_music_hide_library_artists_title">Ascunde artiștii</string>
   <string name="morphe_music_hide_library_artists_summary">Ascunde artiștii din fila Bibliotecă</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Ascunde bara \"Fără conexiune\"</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Ascunde bara de stare a conexiunii și solicitarea de mod offline de la baza ecranului</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Elimină bara de jos care afișează Fără conexiune, Conexiune slabă sau Online din nou, precum și solicitarea de mod offline care trimite către descărcări</string>
   <string name="morphe_music_hide_list_shelves_title">Ascunde rafturile tip listă</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Elimină rândurile verticale de melodii și playlisturi din feed-urile de start și navigare</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Panou versuri</string>

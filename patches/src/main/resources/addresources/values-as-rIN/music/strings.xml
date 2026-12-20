@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">লাইব্ৰেৰী টেবত \'পচন্দ কৰা সংগীত\' লুকুৱাই ৰাখে</string>
   <string name="morphe_music_hide_library_artists_title">শিল্পীসকলক লুকুৱাওক</string>
   <string name="morphe_music_hide_library_artists_summary">লাইব্ৰেৰী টেবত শিল্পীসকলক লুকুৱায়</string>
+  <string name="morphe_music_hide_no_connection_bar_title">\'সংযোগ নাই\' বাৰটি লুকুৱাওক</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">স্ক্ৰীনৰ তলত থকা সংযোগৰ স্থিতি বাৰ আৰু অফলাইন প্ৰমপ্টটো লুকুৱায়</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">সংযোগ নাই, সংযোগ দুৰ্বল বা পুনৰ অনলাইন হৈছে বুলি দেখুওৱা তলৰ বাৰটো আৰু ডাউনলোডৰ সৈতে লিংক কৰা অফলাইন প্ৰমপ্টটো আঁতৰ কৰে</string>
   <string name="morphe_music_hide_list_shelves_title">লিস্ট শ্বেল্ফসমূহ লুকুৱাওক</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">হোম আৰু ব্ৰাউজ ফিডৰ পৰা উলম্ব গান আৰু প্লেলিষ্ট ৰোসমূহ আঁতৰ কৰে</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">লিৰিকছ পেনেল</string>

@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Приховує \"Вподобана музика\" на вкладці \"Бібліотека\"</string>
   <string name="morphe_music_hide_library_artists_title">Сховати виконавців</string>
   <string name="morphe_music_hide_library_artists_summary">Приховує виконавців на вкладці \"Бібліотека\"</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Приховати панель \"Немає з\'єднання\"</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Приховує панель статусу підключення та підказку про офлайн-режим у нижній частині екрана</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Видаляє нижню панель, яка відображає повідомлення \"Немає з\'єднання\", \"Погане з\'єднання» або \"Знову в мережі\", а також підказку про офлайн-режим із посиланням на завантаження</string>
   <string name="morphe_music_hide_list_shelves_title">Приховати панелі-списки</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Видаляє вертикальні рядки пісень і списків відтворення зі стрічок головної сторінки та пошуку</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Панель текстів пісень</string>

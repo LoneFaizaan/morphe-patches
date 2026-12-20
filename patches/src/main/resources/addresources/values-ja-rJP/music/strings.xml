@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">ライブラリタブに表示される「高く評価した音楽」を非表示にします</string>
   <string name="morphe_music_hide_library_artists_title">アーティストを非表示</string>
   <string name="morphe_music_hide_library_artists_summary">ライブラリタブのアーティストを非表示にします</string>
+  <string name="morphe_music_hide_no_connection_bar_title">「接続なし」バーを非表示にする</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">画面下部の接続ステータスバーとオフラインプロンプトを非表示にします</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">「接続なし」、「接続不良」または「オンラインに戻りました」を表示する下部バーと、ダウンロードへのリンクを含むオフラインプロンプトを削除します</string>
   <string name="morphe_music_hide_list_shelves_title">リスト表示欄を非表示</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">ホームおよび閲覧フィードから、曲とプレイリストの垂直行を削除します</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">歌詞欄</string>
@@ -1296,7 +1299,7 @@ Cookie を貼り付ける手順:
   <!-- Number of playlist songs in the queue so far, out of all songs. Shown when the queue opens and every 25 songs, while the others are still searched. -->
   <string name="morphe_music_open_music_links_playlist_progress">%2$s曲中 %1$s曲を読み込み済み</string>
   <!-- Number of playlist songs found on YouTube Music and added to the queue, out of all songs. -->
-  <string name="morphe_music_open_music_links_playlist_loaded">プレイリストを読み込みました：%2$s曲中 %1$s曲が見つかりました</string>
+  <string name="morphe_music_open_music_links_playlist_loaded">プレイリストを読み込みました：%2$s 曲中 %1$s 曲が見つかりました</string>
   <string name="morphe_music_open_music_links_not_found">YouTube Music で見つかりませんでした</string>
   <string name="morphe_music_open_music_links_no_link">Spotify、Apple Music、Deezer、またはTIDALのリンクが見つかりませんでした</string>
   <!-- misc.musiclinks.shareMusicServiceLinksPatch -->

@@ -201,6 +201,9 @@ Second \"item\" text"</string>
   <string name="morphe_music_hide_library_liked_music_summary">Kitabxana panelində \"Bəyənilmiş musiqini\" gizlədir</string>
   <string name="morphe_music_hide_library_artists_title">Sənətçiləri gizlət</string>
   <string name="morphe_music_hide_library_artists_summary">Kitabxana panelində sənətçiləri gizlədir</string>
+  <string name="morphe_music_hide_no_connection_bar_title">\"Bağlantı yoxdur\" panelini gizlət</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Ekranın aşağısındakı bağlantı statusu panelini və oflayn bildirişini gizlədir</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Bağlantı yoxdur, Zəif bağlantı və ya Yenidən onlayn mesajlarını göstərən aşağı paneli və yükləmələrə keçid təmin edən oflayn bildirişini silir</string>
   <string name="morphe_music_hide_list_shelves_title">Siyahı bölmələrini gizlət</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Əsas səhifə və kəşf xəbər axınlarından şaquli mahnı və siyahı sətirlərini silir</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Mahnı sözləri paneli</string>

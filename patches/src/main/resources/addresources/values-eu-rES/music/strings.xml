@@ -201,6 +201,9 @@ Esportazio karpeta: %s"</string>
   <string name="morphe_music_hide_library_liked_music_summary">\'Gustuko musika\' ezkutatzen ditu Liburutegi fitxan</string>
   <string name="morphe_music_hide_library_artists_title">Ezkutatu artistaak</string>
   <string name="morphe_music_hide_library_artists_summary">Liburutegiko fitxako artistaak ezkutatzen ditu</string>
+  <string name="morphe_music_hide_no_connection_bar_title">Ezkutatu \'Konexioik ez\' barra</string>
+  <string name="morphe_music_hide_no_connection_bar_summary">Konexio-estatus barra eta pantailaren beheko offline ohartupena ezkutatzen ditu</string>
+  <string name="morphe_music_hide_no_connection_bar_ai_hint">Konexioik ez, Konexio txarra edo Berriz linean dagoen barra behekoa eta deskargalara lotzen den offline ohartupena kenden ditu</string>
   <string name="morphe_music_hide_list_shelves_title">Ezkutatu zerrenda estanteak</string>
   <string name="morphe_music_hide_list_shelves_ai_hint">Kendu abestu eta playlist lerro bertikalak etxeko eta arakastu feed-etatik</string>
   <string name="morphe_music_hide_lyrics_panel_category_title">Letren panela</string>
